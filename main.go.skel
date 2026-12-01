@@ -1,0 +1,55 @@
+package main
+
+import (
+	"fmt"
+	"os"
+	"strings"
+)
+
+func main() {
+
+	day := "01"
+	test := 1
+
+	dataPath := "../data/"
+	var dataFile string
+	if test == 0 {
+		dataFile = dataPath + day + ".txt"
+	} else if test == 1 {
+		dataFile = dataPath + day + "_test.txt"
+	} else {
+		dataFile = fmt.Sprintf("%s%d%s", dataPath+day+"_test_", test, ".txt")
+	}
+
+	fmt.Println("Advent of Code, Day " + day)
+	fmt.Println("Puzzle data: " + dataFile)
+
+	data, err := os.ReadFile(dataFile)
+	if err != nil {
+		panic(err)
+	}
+
+	lines := strings.Split(strings.TrimSpace(string(data)), "\n")
+
+	fmt.Println("Part 1: ", solve1(lines))
+	fmt.Println("Part 2: ", solve2(lines))
+
+}
+
+func solve1(lines []string) int {
+	result := 0
+
+	m := make(map[string]int)
+
+	for l := range lines {
+
+	}
+
+	return result
+}
+
+func solve2(lines []string) int {
+	result := 0
+
+	return result
+}
