@@ -14,11 +14,12 @@ func main() {
 
 	dataPath := "../data/"
 	var dataFile string
-	if test == 0 {
+	switch test {
+	case 0:
 		dataFile = dataPath + day + ".txt"
-	} else if test == 1 {
+	case 1:
 		dataFile = dataPath + day + "_test.txt"
-	} else {
+	default:
 		dataFile = fmt.Sprintf("%s%d%s", dataPath+day+"_test_", test, ".txt")
 	}
 

@@ -13,12 +13,13 @@ func main() {
 
 	dataPath := "../data/"
 	var dataFile string
-	if test == 0 {
-		dataFile = dataPath + day + ".txt"
-	} else if test == 1 {
-		dataFile = dataPath + day + "_test.txt"
-	} else {
-		dataFile = fmt.Sprintf("%s%d%s", dataPath+day+"_test_", test, ".txt")
+	switch test {
+		case 0:
+			dataFile = dataPath + day + ".txt"
+		case 1:
+			dataFile = dataPath + day + "_test.txt"
+		default:
+			dataFile = fmt.Sprintf("%s%d%s", dataPath+day+"_test_", test, ".txt")
 	}
 
 	fmt.Println("Advent of Code, Day " + day)
@@ -38,12 +39,6 @@ func main() {
 
 func solve1(lines []string) int {
 	result := 0
-
-	m := make(map[string]int)
-
-	for l := range lines {
-
-	}
 
 	return result
 }
