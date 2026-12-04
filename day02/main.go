@@ -105,8 +105,8 @@ func solve2(lines []string) int {
 		if num_colors[act_color] == 0 {
 			farthest_map = get_farthest(num_colors, distances)
 		}
-		steps_remaining -= 1
 
+		steps_remaining -= 1
 		if steps_remaining == 0 {
 			break
 		}
